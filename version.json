@@ -1,0 +1,11 @@
+{
+  "latest_version": "1.0.1",
+  "min_client_version": "1.7.0",
+  "full_download_url": "https://your-cdn.example.com/cards/cards_full_1.0.1.json.gz",
+  "full_md5": "c0cde2203ca613afdfb12ef05d3260ab",
+  "full_size": 680094,
+  "patch_list": [],
+  "update_note": "Data update 1.0.1",
+  "card_count": 2305,
+  "released_at": "2026-08-07T02:57:35.543466"
+}
