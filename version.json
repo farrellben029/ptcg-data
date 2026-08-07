@@ -1,0 +1,18 @@
+{
+  "latest_version": "1.0.3",
+  "min_client_version": "1.7.0",
+  "full_download_url": "https://cdn.jsdelivr.net/gh/farrellben029/ptcg-data@main/cards_full_1.0.3.json.gz",
+  "full_md5": "2a17bf0d0d4f47d7ffb96601734a237b",
+  "full_size": 702562,
+  "patch_list": [
+    {
+      "from_version": "1.0.2",
+      "patch_url": "https://cdn.jsdelivr.net/gh/farrellben029/ptcg-data@main/cards_patch_1.0.2_to_1.0.3.json.gz",
+      "patch_md5": "b271ed15d82aefa50b8d8aacc8197e5c",
+      "patch_size": 719887
+    }
+  ],
+  "update_note": "数据更新 1.0.3",
+  "card_count": 4566,
+  "released_at": "2026-08-07T10:14:56.311670"
+}
