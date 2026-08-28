@@ -1,0 +1,10 @@
+{
+  "data_version": "1.0.0",
+  "tour_file": "tour_series.json.gz",
+  "tour_md5": "bb0f882b7e0fab40f476e177dcf62de4",
+  "tour_size": 1898,
+  "deck_file": "deck_stats.json.gz",
+  "deck_md5": "d85081881686908450812f30a114ae67",
+  "deck_size": 54985,
+  "reg_count": 40
+}

@@ -15,5 +15,12 @@
   "update_note": "数据更新 1.0.4 · 卡牌+卡组+Smogon",
   "card_count": 4642,
   "deck_count": 181,
-  "released_at": "2026-08-07T20:32:19.099976"
+  "released_at": "2026-08-07T20:32:19.099976",
+  "data_version": "1.0.0",
+  "tour_url": "https://cdn.jsdelivr.net/gh/farrellben029/ptcg-data@main/tour_series.json.gz",
+  "tour_md5": "bb0f882b7e0fab40f476e177dcf62de4",
+  "tour_size": 1898,
+  "deck_url": "https://cdn.jsdelivr.net/gh/farrellben029/ptcg-data@main/deck_stats.json.gz",
+  "deck_md5": "d85081881686908450812f30a114ae67",
+  "deck_size": 54985
 }
