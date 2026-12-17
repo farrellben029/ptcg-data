@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "packageName": "com.tenchale.pokedex",
+  "versionCode": 26,
+  "versionName": "1.8.2",
+  "minSdk": 24,
+  "size": 373119767,
+  "sha256": "aacee8d93b6ad82b365928a342aab1fb24af52704f79b95048fa6a90b55cf617",
+  "urls": [
+    "https://github.com/farrellben029/ptcg-data/releases/download/v1.8.2/pokedex-26.apk"
+  ],
+  "notes": "保留原有 ViT，新增主体定位、低置信度确认、档案备份和更新校验。请勿卸载旧版。",
+  "patch": {
+    "fromCode": 20,
+    "baseSha256": "d5097b2d372f601abca39c321bd854a5d00b049e38aa11a05eb425b6ac5f94b8",
+    "size": 182216778,
+    "sha256": "01fe186c1e4e3cb8735b99393954bc8891f1228def1d24cc0a75382299fbf104",
+    "urls": [
+      "https://github.com/farrellben029/ptcg-data/releases/download/v1.8.2/pokedex-26-from-20.npd"
+    ]
+  }
+}
