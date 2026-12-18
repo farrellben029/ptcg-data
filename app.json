@@ -1,22 +1,22 @@
 {
   "schema": 1,
   "packageName": "com.tenchale.pokedex",
-  "versionCode": 26,
-  "versionName": "1.8.2",
+  "versionCode": 27,
+  "versionName": "1.8.3",
   "minSdk": 24,
-  "size": 373119767,
-  "sha256": "aacee8d93b6ad82b365928a342aab1fb24af52704f79b95048fa6a90b55cf617",
+  "size": 373550851,
+  "sha256": "47a1484bf5d2d731fca10a9f8d3314cdf5a70026b67175d2eb3129bcd244597a",
   "urls": [
-    "https://github.com/farrellben029/ptcg-data/releases/download/v1.8.2/pokedex-26.apk"
+    "https://github.com/farrellben029/ptcg-data/releases/download/v1.8.3/pokedex-27.apk"
   ],
-  "notes": "保留原有 ViT，新增主体定位、低置信度确认、档案备份和更新校验。请勿卸载旧版。",
+  "notes": "新增 3D 图鉴与精灵球主题。可按需下载普通和闪光模型，支持离线查看、旋转、缩放与暂停。请直接覆盖安装，保留旧版数据。",
   "patch": {
-    "fromCode": 20,
-    "baseSha256": "d5097b2d372f601abca39c321bd854a5d00b049e38aa11a05eb425b6ac5f94b8",
-    "size": 182216778,
-    "sha256": "01fe186c1e4e3cb8735b99393954bc8891f1228def1d24cc0a75382299fbf104",
+    "fromCode": 26,
+    "baseSha256": "aacee8d93b6ad82b365928a342aab1fb24af52704f79b95048fa6a90b55cf617",
+    "size": 8278321,
+    "sha256": "346b8bb9a199d2874a03ea7bb78e2d5ec19debc60ee13b46db5785efb25b3e23",
     "urls": [
-      "https://github.com/farrellben029/ptcg-data/releases/download/v1.8.2/pokedex-26-from-20.npd"
+      "https://github.com/farrellben029/ptcg-data/releases/download/v1.8.3/pokedex-27-from-26.npd"
     ]
   }
 }
