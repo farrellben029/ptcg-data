@@ -1,22 +1,22 @@
 {
   "schema": 1,
   "packageName": "com.tenchale.pokedex",
-  "versionCode": 28,
-  "versionName": "1.8.4",
+  "versionCode": 29,
+  "versionName": "1.9.0",
   "minSdk": 24,
-  "size": 373821339,
-  "sha256": "53b9a639492af06bc2e4a97bea0919adb4396ada471e35fd09beb44124e2ba37",
+  "size": 374967091,
+  "sha256": "1187ef84b079358776b7c6aec3c4545a4e7ac9f0d2d7fa8c53a87752154fcdb2",
   "urls": [
-    "https://github.com/farrellben029/ptcg-data/releases/download/v1.8.4/pokedex-28.apk"
+    "https://github.com/farrellben029/ptcg-data/releases/download/v1.9.0/pokedex-29.apk"
   ],
-  "notes": "改进小目标、复杂背景和多目标识别，保留整图候选供核对。新增 3D 展示平台，优化图鉴说明、候选选择和详情页返回。已有模型无需重新下载。",
+  "notes": "图鉴整合为全国、地区和对战三个入口。新增特性、技能、道具、天气和场地组合查询，新手入门与属性克制表。支持按作品查学习表，区分极巨化和 Z 招式。新增属性图标，优化详情返回与识别候选排序。",
   "patch": {
-    "fromCode": 27,
-    "baseSha256": "47a1484bf5d2d731fca10a9f8d3314cdf5a70026b67175d2eb3129bcd244597a",
-    "size": 15289009,
-    "sha256": "6fe1295f40a365aa7845f836b5f1b6d1c7741903737ae5ed50511c16b213cf9a",
+    "fromCode": 28,
+    "baseSha256": "53b9a639492af06bc2e4a97bea0919adb4396ada471e35fd09beb44124e2ba37",
+    "size": 5542561,
+    "sha256": "4f8214db5bff54ac38217398b3f13ea3d6b57fcecbbc48ebbf00d9d64a3e8162",
     "urls": [
-      "https://github.com/farrellben029/ptcg-data/releases/download/v1.8.4/pokedex-28-from-27.npd"
+      "https://github.com/farrellben029/ptcg-data/releases/download/v1.9.0/pokedex-29-from-28.npd"
     ]
   }
 }
