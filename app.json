@@ -1,22 +1,22 @@
 {
   "schema": 1,
   "packageName": "com.tenchale.pokedex",
-  "versionCode": 29,
-  "versionName": "1.9.0",
+  "versionCode": 31,
+  "versionName": "1.9.1",
   "minSdk": 24,
-  "size": 374967091,
-  "sha256": "1187ef84b079358776b7c6aec3c4545a4e7ac9f0d2d7fa8c53a87752154fcdb2",
+  "size": 375229613,
+  "sha256": "ce84e18f386a6d78e1da03813a76ed65044483b948332fd7f736d9710ba64af9",
   "urls": [
-    "https://github.com/farrellben029/ptcg-data/releases/download/v1.9.0/pokedex-29.apk"
+    "https://github.com/farrellben029/ptcg-data/releases/download/v1.9.1/pokedex-31.apk"
   ],
-  "notes": "图鉴整合为全国、地区和对战三个入口。新增特性、技能、道具、天气和场地组合查询，新手入门与属性克制表。支持按作品查学习表，区分极巨化和 Z 招式。新增属性图标，优化详情返回与识别候选排序。",
+  "notes": "新增资料图鉴、培育资料和六项实用工具。伤害计算支持第一至第九世代、形态、道具、特性和单双打场地效果。新增独立 Beta 入口。",
   "patch": {
-    "fromCode": 28,
-    "baseSha256": "53b9a639492af06bc2e4a97bea0919adb4396ada471e35fd09beb44124e2ba37",
-    "size": 5542561,
-    "sha256": "4f8214db5bff54ac38217398b3f13ea3d6b57fcecbbc48ebbf00d9d64a3e8162",
+    "fromCode": 29,
+    "baseSha256": "1187ef84b079358776b7c6aec3c4545a4e7ac9f0d2d7fa8c53a87752154fcdb2",
+    "size": 8153344,
+    "sha256": "fe9400841fd04a5e8d4b5875e23777bdbd978904168d331e781156e69174da92",
     "urls": [
-      "https://github.com/farrellben029/ptcg-data/releases/download/v1.9.0/pokedex-29-from-28.npd"
+      "https://github.com/farrellben029/ptcg-data/releases/download/v1.9.1/pokedex-31-from-29.npd"
     ]
   }
 }
