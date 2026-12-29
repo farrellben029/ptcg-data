@@ -1,22 +1,22 @@
 {
   "schema": 1,
   "packageName": "com.tenchale.pokedex",
-  "versionCode": 31,
-  "versionName": "1.9.1",
+  "versionCode": 40,
+  "versionName": "1.9.2",
   "minSdk": 24,
-  "size": 375229613,
-  "sha256": "ce84e18f386a6d78e1da03813a76ed65044483b948332fd7f736d9710ba64af9",
+  "size": 387041653,
+  "sha256": "eab64cd139277fb344393b38f85f3c5c02ee5f428e579391f15634fd894e8221",
   "urls": [
-    "https://github.com/farrellben029/ptcg-data/releases/download/v1.9.1/pokedex-31.apk"
+    "https://github.com/farrellben029/ptcg-data/releases/download/v1.9.2/pokedex-40.apk"
   ],
-  "notes": "新增资料图鉴、培育资料和六项实用工具。伤害计算支持第一至第九世代、形态、道具、特性和单双打场地效果。新增独立 Beta 入口。",
+  "notes": "新增对战模拟，支持单打、双打与同屏对战。重做队伍弱点分析，增加补防推荐、跨世代资料对照和物品图册。优化精灵编辑、搜索与长列表浏览。",
   "patch": {
-    "fromCode": 29,
-    "baseSha256": "1187ef84b079358776b7c6aec3c4545a4e7ac9f0d2d7fa8c53a87752154fcdb2",
-    "size": 8153344,
-    "sha256": "fe9400841fd04a5e8d4b5875e23777bdbd978904168d331e781156e69174da92",
+    "fromCode": 31,
+    "baseSha256": "ce84e18f386a6d78e1da03813a76ed65044483b948332fd7f736d9710ba64af9",
+    "size": 16231875,
+    "sha256": "7e46130d62a2547b5ce5d3454e21ac13a628479268a1e9b702f0c34a05279efa",
     "urls": [
-      "https://github.com/farrellben029/ptcg-data/releases/download/v1.9.1/pokedex-31-from-29.npd"
+      "https://github.com/farrellben029/ptcg-data/releases/download/v1.9.2/pokedex-40-from-31.npd"
     ]
   }
 }
